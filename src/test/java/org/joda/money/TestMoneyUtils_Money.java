@@ -32,7 +32,7 @@ class TestMoneyUtils_Money {
     private static final Money GBP_M10 = Money.parse("GBP -10");
     private static final Money GBP_M30 = Money.parse("GBP -30");
     private static final Money EUR_30 = Money.parse("EUR 30");
-
+    
     //-----------------------------------------------------------------------
     // checkNotNull(Object,String)
     //-----------------------------------------------------------------------
@@ -205,7 +205,7 @@ class TestMoneyUtils_Money {
     //-----------------------------------------------------------------------
     @Test
     void test_subtract() {
-        assertThat(MoneyUtils.subtract(GBP_20, GBP_30)).isEqualTo(GBP_M10);
+        assertThat(MoneyUtils.subtract(GBP_20, EUR_30)).isEqualTo(GBP_M10);
     }
 
     @Test

@@ -51,7 +51,7 @@ public final class MoneyUtils {
      * @return true if the money is null or zero
      */
     public static boolean isZero(BigMoneyProvider moneyProvider) {
-        return (moneyProvider == null || moneyProvider.toBigMoney().isZero());
+        return moneyProvider.toBigMoney().isZero();
     }
 
     /**

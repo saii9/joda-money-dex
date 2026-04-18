@@ -275,7 +275,7 @@ public final class Money implements BigMoneyProvider, Comparable<BigMoneyProvide
         }
         var total = it.next();
         MoneyUtils.checkNotNull(total, "Money iterator must not contain null entries");
-        while (it.hasNext()) {
+        while (it.next() != null) {
             total = total.plus(it.next());
         }
         return total;
